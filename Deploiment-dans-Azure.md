@@ -1,5 +1,5 @@
 # Requis
-* Un Compte microsoft azure
+* Un compte microsoft azure
 * Git
 
 ## Creer la base de données
