@@ -26,12 +26,12 @@ Maintenant que l'application a ete creer, il faut la configurer. Dans un premier
 
 ![Application Settings dans Azure](https://imgur.com/UrHtM6M)
 
-Il faut maintenant configurer le deploiment de l'application. Pour sa simpliciter, j'ai selectionner l'option Git local et kudu comme builder.
-Ensuite, il vous faudra creer vos identifiant de deploiment.Pour ce faire, seletionner Deployment Credentials. Dans la section User Credentials creer un usager pour le deploiment.
+Il faut maintenant configurer le deploiment de l'application. Pour sa simpliciter, j'ai selectionner l'option **Git local** et **kudu** comme builder.
+Ensuite, il vous faudra creer vos identifiant de deploiment.Pour ce faire, selectionner Deployment Credentials. Dans la section User Credentials creer un usager pour le deploiment.
 
 ![Creation d'un usager de deploiment](https://imgur.com/2I4xLNs)
 
-Apres avoir creer l'usager, noter le Git clone URL.
+Apres avoir creer l'usager, noter le **Git clone URL**.
 
 Finalement, vous pouvez maintenant deployer votre application. Pour ce faire, a partir de votre Shell preferer (sa fonctionne super bien a partir de Azure Cloud Shell):
 
